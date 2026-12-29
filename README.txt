@@ -6,7 +6,7 @@ Files:
 - script.js: mobile menu and enquiry form behaviour
 
 BEFORE PUBLISHING
-1. The enquiry form is configured for Okuhle.int.solutions@gmail.com. The WhatsApp Business Number is +27 62 214 2011.
+1. The enquiry form is configured for Okuhle.int.solutions@gmail.com. The WhatsApp Business Number is +27 61 815 3647.
 2. Review every service description and remove any service you are not ready to offer.
 3. Check all content on a phone and computer before sharing the website publicly.
 
